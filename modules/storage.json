@@ -33,6 +33,11 @@
       "description": "In-memory [abstract-level] database for Node.js and browsers.",
       "compatibility": ["abstract-level"],
       "timeless": true
+    },
+    "dynamodb-level": {
+      "github": "KamorionLabs/dynamodb-level",
+      "description": "An [abstract-level] database backed by one Amazon DynamoDB table. Also usable as a self-hosted TinaCMS database adapter. Successor of [dynamodb-leveldown].",
+      "compatibility": ["abstract-level"]
     }
   }
 }

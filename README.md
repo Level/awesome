@@ -48,27 +48,33 @@ Abstract class for a lexicographically sorted key-value database.
 
 ### [`level`][level]
 
-[![npm package version](https://img.shields.io/npm/v/level)](https://www.npmjs.com/package/level) [![npm downloads](https://img.shields.io/npm/dw/level)](https://www.npmjs.com/package/level) [![License](https://img.shields.io/npm/l/level?color=blue)](https://www.npmjs.com/package/level) [![Last commit](https://img.shields.io/github/last-commit/Level/level?color=brightgreen)](https://github.com/Level/level) [![Contributors](https://img.shields.io/github/contributors/Level/level?color=blue)](https://github.com/Level/level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-2.0-brightgreen.svg)
+[![npm package version](https://img.shields.io/npm/v/level)](https://www.npmjs.com/package/level) [![npm downloads](https://img.shields.io/npm/dw/level)](https://www.npmjs.com/package/level) [![License](https://img.shields.io/npm/l/level?color=blue)](https://www.npmjs.com/package/level) [![Last commit](https://img.shields.io/github/last-commit/Level/level?color=brightgreen)](https://github.com/Level/level) [![Contributors](https://img.shields.io/github/contributors/Level/level?color=blue)](https://github.com/Level/level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-3.1-brightgreen.svg)
 
 Universal [`abstract-level`][abstract-level] database for Node.js and browsers. Main entry point for beginners.
 
 ### [`classic-level`][classic-level]
 
-[![npm package version](https://img.shields.io/npm/v/classic-level)](https://www.npmjs.com/package/classic-level) [![npm downloads](https://img.shields.io/npm/dw/classic-level)](https://www.npmjs.com/package/classic-level) [![License](https://img.shields.io/npm/l/classic-level?color=blue)](https://www.npmjs.com/package/classic-level) [![Last commit](https://img.shields.io/github/last-commit/Level/classic-level?color=brightgreen)](https://github.com/Level/classic-level) [![Contributors](https://img.shields.io/github/contributors/Level/classic-level?color=blue)](https://github.com/Level/classic-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-2.0-brightgreen.svg)
+[![npm package version](https://img.shields.io/npm/v/classic-level)](https://www.npmjs.com/package/classic-level) [![npm downloads](https://img.shields.io/npm/dw/classic-level)](https://www.npmjs.com/package/classic-level) [![License](https://img.shields.io/npm/l/classic-level?color=blue)](https://www.npmjs.com/package/classic-level) [![Last commit](https://img.shields.io/github/last-commit/Level/classic-level?color=brightgreen)](https://github.com/Level/classic-level) [![Contributors](https://img.shields.io/github/contributors/Level/classic-level?color=blue)](https://github.com/Level/classic-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-3.1-brightgreen.svg)
 
 An [`abstract-level`][abstract-level] database backed by LevelDB.
 
 ### [`browser-level`][browser-level]
 
-[![npm package version](https://img.shields.io/npm/v/browser-level)](https://www.npmjs.com/package/browser-level) [![npm downloads](https://img.shields.io/npm/dw/browser-level)](https://www.npmjs.com/package/browser-level) [![License](https://img.shields.io/npm/l/browser-level?color=blue)](https://www.npmjs.com/package/browser-level) [![Last commit](https://img.shields.io/github/last-commit/Level/browser-level?color=brightgreen)](https://github.com/Level/browser-level) [![Contributors](https://img.shields.io/github/contributors/Level/browser-level?color=blue)](https://github.com/Level/browser-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-2.0-brightgreen.svg)
+[![npm package version](https://img.shields.io/npm/v/browser-level)](https://www.npmjs.com/package/browser-level) [![npm downloads](https://img.shields.io/npm/dw/browser-level)](https://www.npmjs.com/package/browser-level) [![License](https://img.shields.io/npm/l/browser-level?color=blue)](https://www.npmjs.com/package/browser-level) [![Last commit](https://img.shields.io/github/last-commit/Level/browser-level?color=brightgreen)](https://github.com/Level/browser-level) [![Contributors](https://img.shields.io/github/contributors/Level/browser-level?color=blue)](https://github.com/Level/browser-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-3.1-brightgreen.svg)
 
 An [`abstract-level`][abstract-level] database for browsers, backed by IndexedDB.
 
 ### [`memory-level`][memory-level]
 
-[![npm package version](https://img.shields.io/npm/v/memory-level)](https://www.npmjs.com/package/memory-level) [![npm downloads](https://img.shields.io/npm/dw/memory-level)](https://www.npmjs.com/package/memory-level) [![License](https://img.shields.io/npm/l/memory-level?color=blue)](https://www.npmjs.com/package/memory-level) [![Last commit](https://img.shields.io/github/last-commit/Level/memory-level?color=brightgreen)](https://github.com/Level/memory-level) [![Contributors](https://img.shields.io/github/contributors/Level/memory-level?color=blue)](https://github.com/Level/memory-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-2.0-brightgreen.svg)
+[![npm package version](https://img.shields.io/npm/v/memory-level)](https://www.npmjs.com/package/memory-level) [![npm downloads](https://img.shields.io/npm/dw/memory-level)](https://www.npmjs.com/package/memory-level) [![License](https://img.shields.io/npm/l/memory-level?color=blue)](https://www.npmjs.com/package/memory-level) [![Last commit](https://img.shields.io/github/last-commit/Level/memory-level?color=brightgreen)](https://github.com/Level/memory-level) [![Contributors](https://img.shields.io/github/contributors/Level/memory-level?color=blue)](https://github.com/Level/memory-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-3.1-brightgreen.svg)
 
 In-memory [`abstract-level`][abstract-level] database for Node.js and browsers.
+
+### [`dynamodb-level`][dynamodb-level]
+
+[![npm package version](https://img.shields.io/npm/v/dynamodb-level)](https://www.npmjs.com/package/dynamodb-level) [![npm downloads](https://img.shields.io/npm/dw/dynamodb-level)](https://www.npmjs.com/package/dynamodb-level) [![License](https://img.shields.io/npm/l/dynamodb-level?color=blue)](https://www.npmjs.com/package/dynamodb-level) [![Last commit](https://img.shields.io/github/last-commit/KamorionLabs/dynamodb-level)](https://github.com/KamorionLabs/dynamodb-level) [![Contributors](https://img.shields.io/github/contributors/KamorionLabs/dynamodb-level?color=blue)](https://github.com/KamorionLabs/dynamodb-level/graphs/contributors) ![abstract-level](https://img.shields.io/badge/abstract--level-3.1-brightgreen.svg)
+
+An [`abstract-level`][abstract-level] database backed by one Amazon DynamoDB table. Also usable as a self-hosted TinaCMS database adapter. Successor of [`dynamodb-leveldown`][dynamodb-leveldown].
 
 ## Encodings
 
@@ -2128,6 +2134,8 @@ Module and resource authors are welcome and encouraged to add an entry for their
 [dulcimer]: https://github.com/fritzy/dulcimer
 
 [dynamo-down]: https://github.com/jed/dynamo-down
+
+[dynamodb-level]: https://github.com/KamorionLabs/dynamodb-level
 
 [dynamodb-leveldown]: https://github.com/GioCirque/DynamoDb-LevelDown
 
